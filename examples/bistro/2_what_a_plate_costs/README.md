@@ -8,38 +8,37 @@
 
 ---
 
-Dee, **ribeye frites cost you $14.29 a plate, half chicken $2.91 and mussels $5.26.** I can't total the salad or brûlée yet because some prices are missing.
+Dee, your **ribeye frites costs $14.29 in food and leaves $21.71** of the $36, which is 39.7% food cost.
 
-| Dish | Menu | Food cost | Food cost % | Left after food | Sold a week | Left a week |
+**The steak is $13.58 of that.** One ounce more or less on the plate is $1.13, or **$54 a week** at 48 steaks.
+
+**To get ribeye to 30%** you'd need to charge $47.65. The other way at $36 is a steak of just under 9 oz. I used 30% only as a yardstick, so it's your call. Even at 39.7%, it leaves the most dollars per plate on this list.
+
+| Dish | Price | Food cost | Food % | Left per plate | Sold a week | Left per week |
 |---|---|---|---|---|---|---|
-| Ribeye frites | $36 | $14.29 | 39.7% | $21.71 | 48 | $1,042 |
-| Half chicken | $24 | $2.91 | 12.1% | $21.09 | 60 | $1,265 |
-| Mussels | $21 | $5.26 | 25.0% | $15.74 | 40 | $630 |
-| House salad | $11 | $0.84 so far | not yet | not yet | 55 | not yet |
-| Brûlée | $10 | $0.49 so far | not yet | not yet | 45 | not yet |
+| Half chicken | $24 | $2.86 | 11.9% | $21.14 | 60 | **$1,268** |
+| Ribeye frites | $36 | $14.29 | 39.7% | $21.71 | 48 | **$1,042** |
+| Mussels | $21 | $5.26 | 25.0% | $15.74 | 40 | **$630** |
+| House salad | $11 | at least $0.84 | at least 7.7% | at most $10.16 | 55 | at most $559 |
+| Brulee | $10 | at least $0.49 | at least 4.9% | at most $9.51 | 45 | at most $428 |
 
-The salad still needs lemon juice and mustard, and the brûlée needs yolks and sugar. They'd have to add more than $2.46 and $2.51 a plate to push those dishes over 30% food cost.
+"Left" means after food only, before labor, rent and everything else.
 
-**Ribeye**
-- The steak is $13.58 of the $14.29. Each ounce on the plate is worth $1.13, or about $54 a week.
-- To reach 30% food cost, you'd charge about $48, or keep $36 and serve about a 9 oz steak. The 30% is only a common yardstick, so use your own target if you have one.
-- It still leaves the most money per plate, so I wouldn't call it a bad dish. Each extra $1 on the price is $48 a week if you sell the same number.
+- **Half chicken brings in the most each week**, on a price $12 below the ribeye.
+- **Mussels:** the bread is $1.30 of the $5.26, second only to the mussels at $2.75.
+- **Salad and brulee** stay under 30% unless the missing items cost more than $2.46 a salad or $2.51 a brulee.
 
-**Mussels:** the bread is $1.30, about a quarter of the plate's cost.
-
-**What I need from you**
-1. **Ribeye supply:** 48 steaks take about 44 lb a week before trimming, but this invoice has 31.2 lb. Is there a newer invoice or a second supplier? Every $1/lb difference is about $44 a week.
-2. **Brûlée:** what do you pay for eggs and sugar, and how much sugar goes in each?
-3. **Dressing:** is the lemon juice squeezed or bottled? If squeezed, how many ounces do you get from 5 lemons? If bottled, what size and price? Also, how much mustard, and what does it cost?
-4. **Anything not in the notebook?** Fryer oil especially, plus any garlic, herbs or vanilla. These would raise the costs.
+**Check your steak supply.** 48 steaks of 12 oz, with 18% lost in cutting, need **43.9 lb**. This invoice has 31.2 lb, enough for about 34. Was there a second delivery that week, or is the steak or the trim different from the notebook?
 
 **What I assumed**
-- The 12 oz steak is the raw weight after trimming.
-- The 8 oz of fries is cut potato before frying.
-- The chicken's potatoes lose 20% to peeling, like the fries.
-- Cream and wine are in fluid ounces.
-- No mussels get thrown out.
+- Northgate prices are from your December 10 invoice, two weeks old. Lemons, bread, wine, romaine and oil are from your notebook.
+- Cream and wine "oz" are fluid ounces.
+- The chicken's potato has no peel loss because none is written. At 20%, like the fries, it adds about 5 cents.
 
-Meat, dairy, mussel and potato prices are from your 12/10 invoice, and the rest are from your notebook.
+**What I need from you**
+1. Eggs: what do you pay, and for how many?
+2. Sugar: how much per brulee, and what does it cost?
+3. Dressing: what do the 12 oz of lemon juice cost (or how many lemons is it), and how much mustard at what price?
+4. What oil do you fry in, and roughly how much goes in a week? It isn't in the ribeye cost yet, so that $14.29 will go up.
 
-I saved it all to `kitchen_book.xlsx`. Attach it next time so you don't have to send the prices and recipes again.
+Everything is saved in `kitchen_book.xlsx`. Bring it back next time and we can pick up from there.

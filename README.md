@@ -4,7 +4,7 @@
 
 A lowboy is the fridge under the counter. This is the math under the food: four jobs an owner does at night, or doesn't get to.
 
-> *"The butter case shrank from 36 lb to 30 lb but still costs $118.80, so your butter is up 20%."*
+> *"Butter: same $118.80, but the case is 30 lb, not 36. That's $3.30 → $3.96 a lb (+20%)."*
 > From the first example. The invoice looked fine, and its sums were right.
 
 ![A creased supplier invoice and what Lowboy found on it](lowboy/images/01_invoice.jpg)
@@ -47,8 +47,8 @@ The folder [`examples`](examples) on GitHub holds two made-up kitchens, a bistro
 - Pack sizes like `36/1 LB`, `15 DZ`, `4/1 GAL` and meat billed by weight are understood. Ounces, pounds, quarts, grams, pieces and slices are converted. From pieces to weight it asks you once and writes it in the book.
 - US dollars by default. Say another currency and it uses that.
 - Photos: flat, with light from the side. It reads creased and crooked paper, but not what is not there.
-- The arithmetic runs as Python scripts in [`lowboy/skills`](lowboy/skills), so you can read how each number is made. They need `openpyxl` and `xlsxwriter`. Both are on the published list of packages in Claude's code environment. In Claude Code on your own computer: `python3 -m pip install openpyxl xlsxwriter`.
-- **If a number looks wrong**, say *"show me how you got that"*. If it is wrong, write to support@getreadystack.com with the line from the invoice. Black out the names.
+- **How it calculates:** Lowboy is a set of written instructions, no program. Claude writes a small calculation for your numbers and runs it, so "Code execution and file creation" has to be on in your Claude settings (it is by default, says Claude's help page).
+- **If a number looks wrong**, say *"show me how you got that"* and you see the sum behind it. If it is still wrong, write to support@getreadystack.com with the line from the invoice. Black out the names.
 
 ## Data
 
@@ -57,3 +57,9 @@ Lowboy has no server, no account and no connector. It sends nothing to us or to 
 ## Who made it
 
 Rulestamp. Support: support@getreadystack.com. Not made by or connected with Anthropic. "Claude" is named only to say what it works with. Written with the help of AI and tested on the made-up kitchens in the examples. MIT license.
+
+## In this repository
+
+- [`lowboy`](lowboy): the plugin, written instructions only
+- [`examples`](examples): two made-up kitchens, ten jobs, with the files that came out
+- [`tools`](tools): the same sums as small Python programs. The plugin does not use them, we check it with them

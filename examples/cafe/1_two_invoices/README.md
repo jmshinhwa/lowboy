@@ -8,22 +8,21 @@
 
 ---
 
-**No, it isn't right: the bacon line says 1 case at $71.25 but charges $142.50, and your note says only 1 came.** Ask for $71.25 back, which makes D-7862 $531.05 instead of $602.30. The other five lines are correct, and the printed total includes the bacon mistake.
+**No. You're charged for 2 cases of bacon but only 1 came, so you're owed $71.25.** The right total is $531.05, not $602.30. The invoice shows 1 case at $71.25 but charges $142.50, and your note says "only 1 bacon!"
 
-**What changed since Nov 30 (D-7710)**
-- **Eggs:** $41.25 → $52.50 a case, up 27.3% (75¢ more a dozen). That's $22.50 extra on this delivery.
-- **Avocados:** still $52.00 a case, but 40 count instead of 48. That's $1.08 → $1.30 each, up 20%, or $17.33 on this delivery. 40s are normally bigger fruit, so it hurts if you serve by the half or whole, and much less if you portion by weight.
-- **Milk:** $17.80 → $18.60 a case, up 4.5%, or $4.80 on this delivery.
-- **Bacon (case price), cheddar and buns:** no change.
+The other five lines multiply out correctly, and I see no fees.
 
-**Note for your sales rep** (attach the photo, since it has your handwriting on it):
+**What went up since Nov 30: $44.63 more on this delivery**
 
-> Hi, it's Theo at Juno Cafe. Invoice D-7862, 12/14: bacon shows 1 case at $71.25 but is charged $142.50. Only 1 came, so please credit $71.25. I also see eggs went from $41.25 to $52.50 a case, and avocados came 40 ct instead of 48 at the same case price. Can we go back to 48s next delivery? Thanks, Theo
+- **Eggs, $22.50:** $41.25 → $52.50 a case, or $2.75 → $3.50 a dozen (up 27.3%).
+- **Avocados, $17.33:** same $52.00 case, but 40 count instead of 48, so $1.08 → $1.30 each (up 20%). A lower count usually means bigger fruit. The rise matters where you use a set number per plate.
+- **Milk, $4.80:** $17.80 → $18.60 a case (up 4.5%).
 
-If you ordered the 40s, drop the avocado part.
+Bacon, cheddar and buns are the same price.
 
-**Did you order 2 cases of bacon?** You got 1 on Nov 30. If you ordered 2 this time and still need the second, ask them to send it instead of crediting you.
+**Note for your sales rep**
 
-**Your plates:** I don't have your recipes, so I can't say what this does per plate yet. Send me what goes into your egg and avocado dishes and their menu prices, and I'll work it out.
+> Hi, on invoice D-7862 (12/14/2026) we were charged $142.50 for bacon, but only 1 case came, at $71.25. Please credit $71.25. Also, eggs went from $41.25 to $52.50 a case, and avocados came 40 count instead of 48 at the same price. Can you confirm the credit, and that we can still get 48 count?
+> Thanks, Theo, Juno Cafe
 
-Keep [kitchen_book.xlsx](kitchen_book.xlsx) and add it next time, then I can compare.
+Keep `kitchen_book.xlsx` and add it next time, then I can compare. If you add your recipes and menu prices, I can show what these rises do to each plate.

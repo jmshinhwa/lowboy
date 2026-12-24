@@ -9,46 +9,45 @@ Everybody counts. Almost nobody does the second half: compare what is gone with 
 
 Used = opening count + bought − closing count. Missing = used − what the plates needed − what was written down as waste.
 
+**The kitchen book**, `kitchen_book.xlsx`, is among the attached files or in the project. If it is not there, there is none yet: you start a new one. Do not look for it anywhere else.
+
 ## 1. Collect
 
 - **Closing count**: the new one. Handwritten sheets are normal: "1.5 cs", "half a bag", "3 + 2". Turn it into an amount and a unit with the pack size from the kitchen book. If you cannot tell whether a number is a 1 or a 7, ask about that one item, and go on with the rest.
-- **Opening count**: the last one. The script takes it from the kitchen book if it is there.
+- **Opening count**: the last one. It is in the kitchen book (sheet Counts) if they have sent one before.
 - **Bought**: from the deliveries in the book, or from the invoices of that week.
 - **Sold**: plates per dish, from the register report. Match the names to the dishes in the book. Modifiers and staff meals count too if they are written down.
 - **Waste**: what is on the waste sheet.
 
 The recipes have to be in the kitchen book (skill plate-cost does that). Without them there is no "should", only "used". Then say so and take the five most expensive items first: their recipes are enough to find most of the money.
 
-## 2. Let the script calculate
+## 2. Work it out
 
-`count.json`:
+Before you calculate, read `references/units-and-packs.md` (units, pack sizes, the sums) and `references/kitchen-book.md` (the file the owner keeps). Calculate with a small program that you write and run, never in your head.
 
-```json
-{"kitchen": "Larkspur Bistro", "from": "2026-12-14", "to": "2026-12-20", "food_sales": 6120,
- "opening": [{"item": "Lamb shoulder", "amount": 28, "unit": "lb"}],
- "closing": [{"item": "Lamb shoulder", "amount": 8, "unit": "lb"}],
- "sold": [{"dish": "Lamb plate", "count": 48}],
- "waste": [{"item": "Lamb shoulder", "amount": 1, "unit": "lb", "why": "burnt"}]}
-```
+**The dates first.** The week begins the day after the opening count and ends on the day of the closing count. Deliveries on the day of the opening count belong to the week before, deliveries on the day of the closing count to this one. Check that the sales report covers the same days.
 
-Leave out `opening` or `bought` and the script takes them from the book. `from` is the first day after the opening count, `to` the day of the closing count.
+For each item that was counted both times, in the unit it is bought in:
 
-```
-python3 ${CLAUDE_SKILL_DIR}/scripts/count.py count.json <output folder> [kitchen_book.xlsx]
-```
+1. **Used** = opening + bought − closing.
+2. **Plates needed** = for every dish sold: plates × amount from the shelf (trim included, house-made things taken apart into what is in them), added up over all dishes.
+3. **Missing** = used − plates needed − what was written down as waste.
+4. **In money** = missing × price per unit. **In percent** = missing ÷ plates needed.
 
-(`scripts/count.py` in this skill's folder.) It writes `Weekly_count.xlsx` and saves the count in the kitchen book.
+How to read it:
+- Missing more than 3 percent of what the plates needed **and** more than $5: talk about it. Everything else is counting noise.
+- **Less than nothing** by more than 5 percent: there is more on the shelf than there can be. A miscount, a delivery that is not in the book, or a recipe that says more than the plate gets. Look at Usable in the book too: a percentage that is too low makes the plates need more than they do. Sort this out before you talk about what is missing, because the other numbers may be wrong for the same reason.
+- An item that no recipe uses: say how much is gone and that nobody can judge it. A dish that was sold and has no recipe: say so, what went into it shows up as missing.
+- Food cost of the week, if you have the food sales: used × price per unit of everything counted ÷ food sales. Say that it covers only what was counted.
 
-If something shows as MORE THAN POSSIBLE, there is more on the shelf than there can be: a miscount, a delivery that is not in the book, or a recipe that uses less than it says. Look at the `Usable` column in the book too: a percentage that is too low makes the plates need more than they do. Sort that out before you talk about what is missing, because the other numbers may be wrong for the same reason.
+Write `Weekly_count.xlsx` with one sheet, **Missing**, in the look of the kitchen book, the most money first: Item · Unit · Opening · Bought · Closing · Used (formula) · Plates needed · Written down as waste · Missing (formula) · Price per unit · Missing in money (formula), and the sum of the amounts above zero under it.
+
+Then put both counts into the kitchen book, each under the day it was taken, and the plates sold into "Sold a week" if the count covers about a week. An item without a price is counted all the same.
+
+**Finish everything in one last run:** check the sums, save the files, open them again, and let the program print every number the answer needs.
 
 ## 3. Answer
 
-The work is finished when this answer is written, not when the file is saved.
-
-1. **The biggest item, in pounds and in dollars**, and the sum of everything missing.
-2. The next two or three, if they are worth talking about. Everything under a few dollars is counting noise: say "the rest is fine" and leave it.
-3. **How to find it, in the order that is quickest to check**: weigh five portions as they leave the board · count that item again tonight · look at the invoice, did all of it come? (what was billed and never came shows up here as missing) · ask what was thrown away and not written down. Say which one the numbers point to: 13 percent more on every steak looks like portions, one round amount looks like a case that was not delivered or not counted.
-4. What it is in a year if it goes on like this. Once, without drama.
-5. What could not be judged: dishes without a recipe, items not counted.
-
-Never write that somebody is stealing. The numbers show that it is gone, not who or why. The owner has to work with these people tomorrow.
+1. When the numbers are checked and the files are saved, open `references/the-answer.md`.
+2. Write the answer the way it says into the file `count_answer.md`, beside the kitchen book. Read it once with the eyes of a tired owner, and correct what is unclear or too long.
+3. Send exactly that text as your message, from the first line to the last. The file is there so that they find it again tomorrow.

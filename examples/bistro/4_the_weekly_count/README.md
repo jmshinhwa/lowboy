@@ -8,33 +8,44 @@
 
 ---
 
-**It's the ribeye: 5.7 lb missing last week, about $93.** That's 13% more than your 48 plates should have used, or about six plates' worth.
+**Mostly ribeye: 5.5 lb is gone that your plates don't explain, about $90.** That's about 6 steaks. All the shortfalls together come to $99, so the rest is small.
 
-| Ribeye, 13th to 20th | lb |
+| Ribeye, Dec 14–20 | lb |
 |---|---|
-| On the shelf the 13th, plus the delivery on the 17th (28 + 30.4) | 58.4 |
-| Left on the 20th | −7.0 |
-| 48 ribeye frites (12 oz each, 82% left after trim) | −43.9 |
-| Burnt and sent back | −1.8 |
-| **Missing** | **5.7** |
+| On the shelf the 13th | 28 |
+| Delivered the 17th | + 30.4 |
+| On the shelf the 20th | − 7 |
+| **Used** | **51.4** |
+| 48 ribeye frites should take | 43.9 |
+| Burnt and sent back | 2 |
+| **Missing** | **5.5** |
 
-Everything else I could check is fine. Chicken matches exactly (31 birds), and butter, cream, mussels and potatoes together are only about $6 over. If the ribeye gap repeats every week, it's about $4,800 a year.
+Potatoes, mussels, butter and cream are each short by less than $5, which is counting noise. Chicken is dead on: 62 halves sold, 31 birds used.
 
-**Check in this order**
-1. **Weigh five steaks tonight as they're cut.** If portioning explains all of it, they're averaging about 13.5 oz instead of 12.
-2. **Weigh the trim on the next piece.** If portions are right, you're only getting about 73% usable, not 82%.
-3. **Ask what didn't get written down:** drops, remakes, comps, staff meals.
-4. **Recount the ribeye and weigh it at the next delivery.** A whole 15.2 lb piece missing wouldn't fit these numbers, but a light one could.
+**How to find it, quickest first**
+1. Weigh five ribeyes as cut, before cooking. The recipe says 12 oz. An average of 13.5 oz would explain all of it.
+2. Weigh a piece before and after trimming. Your book says you keep 82%. Keeping only 73% would also explain it.
+3. Ask what got dropped, comped or eaten without being written down.
+4. Put the next ribeye delivery on the scale. You were billed for 30.4 lb, and a short weight would look just like this.
+5. Count ribeye again Sunday the 27th and send me that week's sales.
 
-**Price is taking money too.** Ribeye went from $14.85 to $16.35/lb, about $66 more a week at last week's sales. Butter adds about $11. A ribeye plate now costs you $15.75 in food on a $36 price (44%), even when portioned right.
+If every week went like this one, the ribeye would be about $4,700 a year.
 
-**What I assumed**
-- **Dates:** I used the 20th, as written on the sheet and matching your sales report. If you actually counted the right column today (the 24th), send me sales and deliveries for the 21st to 24th, because these numbers would change.
-- **Waste:** I counted two full steaks. If "1#" meant one pound for both, the gap is 6.5 lb, about $106.
-- **Butter:** I read "26 1/2" as pounds.
+**Your money is also going to price rises: about $78 a week at last week's sales**
+- **Butter:** the case went from 36 lb to 30 lb at the same $118.80. That's 20% more per pound. Ask Northgate about it.
+- **Ribeye:** $14.85 to $16.35 a pound, up 10%. A plate of ribeye frites now costs you $15.75 in food on a $36 price (44%), up from $14.29.
+- **Cream:** up 4%. The last invoice also had an $8.50 fuel surcharge that the one before didn't.
 
-**Not checked:** kids pasta has no recipe, eggs had no starting count, and romaine, lemons, bread and wine weren't counted.
+For the six things with a result (ribeye, chicken, butter, cream, mussels, potatoes), you used $1,230 against $5,203 food sales, or 23.6%.
 
-Files are in the download:
-- `Weekly_count.xlsx`
-- `kitchen_book.xlsx`, with this count saved. Attach this one next time.
+**What I couldn't judge**
+- Eggs: no count on the 13th and no price. What do you pay for them?
+- Kids pasta (9 sold) and the staff soup: no recipes.
+- Lemons, romaine, bread, wine and the dressing: not on the count sheet.
+
+**Check how I read your sheet**
+- "(1#)": 1 lb for each of the two steaks. If it was 1 lb for both, you're missing 6.5 lb, about $106.
+- Butter "26 1/2": pounds.
+- Dates: the 13th and 20th, as written at the top. If the right column was really counted today, the 24th, tell me. I'd need the sales since the 20th, and the answer would change.
+
+Saved: `Weekly_count.xlsx` (every item), `kitchen_book.xlsx` (both counts and plates sold added; send this one back next time) and this note, `count_answer.md`.

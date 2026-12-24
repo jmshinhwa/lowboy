@@ -8,45 +8,41 @@
 
 ---
 
-**Send these today (Dec 24).** Tomorrow is Christmas, and your book doesn't show cut-off times or Saturday delivery. I read 60 / 80 / 130 as the **total for both days** (avo toast, egg sando, latte), with 10% extra.
+**Daybreak:** 1 case eggs, 2 cases avocados, 1 case bacon, 2 cases milk, 2 cases buns, about **$327**.
+**Bakery:** 4 loaves, about **$27**.
+**Total about $355** at the last prices in your book.
 
-- **Daybreak, about $275:** 1 case eggs, 1 case avocados, 1 case bacon, 2 cases buns, 2 cases milk
-- **Bakery, about $27:** 4 loaves
-- **Shop run:** 8 ripe avocados. A second case would leave you about 32 extra.
+**Send tonight and call to confirm.** Tomorrow is Christmas, so check that they can deliver Saturday the 26th at all.
 
-**Text to Daybreak**
-```
-Juno Cafe, delivery Sat Dec 26 before open
-1 case eggs large (15 doz)
-1 case avocado (40 ct), ripe please
-1 case bacon sliced (15 lb)
-2 cases brioche bun (48 ct)
-2 cases whole milk (4 gal)
-```
+**To Daybreak Foodservice**
+> Order for Juno Cafe, delivery Saturday Dec 26:
+> Eggs, 1 case (15 dozen)
+> Avocados, 2 cases (40 ct)
+> Bacon, 1 case (15 lb)
+> Whole milk, 2 cases (4 x 1 gal)
+> Brioche buns, 2 packs (48 ct)
 
-**Text to Bakery**
-```
-Juno Cafe, delivery Sat Dec 26 before open
-4 loaves thick slice bread
-```
+**To the bakery**
+> Order for Juno Cafe, Saturday Dec 26:
+> Bread, 4 loaves
 
-**Don't order cheddar.** You have 6 lb and need about 5.5.
+**If either can't deliver,** buy: 10 dozen eggs, 48 avocados, 7 lb bacon, 7 gal milk, 58 buns, 4 loaves.
 
-**Left over after the weekend:** about 38 buns (freeze them), 8 lb bacon (freeze what you won't use soon), 6 dozen eggs and 2 gal milk.
+**Don't order cheddar.** You have 6 lb and need 5.5.
 
-**Check before you send; you didn't count these**
-- Coffee beans: 5.7 lb
-- 12 oz cups and lids: 143 of each
-- Sando sauce: 5½ cups, or just over 1 qt mayo and 1 cup hot sauce to make it
-- Chili oil for the toast, which isn't in the recipe
+**Left over after Sunday, even if you use my 10% spare**
+- **Avocados: 32, and buns: 38.** You can take 1 case of each instead and save $83, but then you have 58 avocados for 60 toasts and 78 buns for 80 sandos. I kept 2 so you don't run out; drop to 1 if next week looks slow.
+- Also about 6 dozen eggs, 8 lb bacon, 2 gal milk. Check the milk date.
 
-**If Daybreak can't deliver Saturday,** buy about 10 dozen eggs, 48 avocados, 7 lb bacon, 58 buns and 7 gal milk yourself. Get 4 loaves too if the bakery can't.
+**Check these, not counted (amounts include the 10%)**
+- Coffee: 5.7 lb (more than one 5 lb bag)
+- Cups and lids: 143 each
+- Mayo: 1.1 qt, and hot sauce: 1.1 cups (for the sando sauce)
+- Chili oil: how much goes on a toast, and do you have enough?
 
-**What would change the order**
-- **60 / 80 / 130 is per day:** make it 2 cases eggs, 3 avocados, 2 bacon, 4 buns, 1 cheddar, 5 milk and 11 loaves, with no extra shop avocados.
-- **Your loaves cut more than 10 slices:** order fewer. I used 10 per loaf.
-- **You're open tomorrow:** whatever you use comes on top of this order.
+**Questions**
+- Did a delivery come after Sunday the 20th? Eggs, avocados, bacon and milk are all higher than that count, and none is in the book. If so, send me the invoice.
+- I read 60 / 80 / 130 as both days together. If that's per day, tell me, because the order gets much bigger.
+- Your last avocado case was 40 ct, down from 48, at the same $52 (20% more each). Worth raising with Daybreak.
 
-Files are in the download:
-- `Order_sheet.xlsx`: its "Supplier?" lines are the uncounted items, figured as if you have none, so they aren't in the totals above. The 8 under "Coming" are your shop avocados.
-- `kitchen_book.xlsx`: updated with today's count.
+Files are: `Order_sheet.xlsx`, `kitchen_book.xlsx` (tonight's count added), `order_answer.md`.

@@ -61,7 +61,7 @@ def convert(amount, frm, to, item=None, name=""):
 def day(s):
     if isinstance(s, dt.datetime):
         return s.date()
-    if isinstance(s, dt.date) or not s:
+    if isinstance(s, dt.date) or not s or str(s).strip() == "?":
         return s or None
     return dt.date.fromisoformat(str(s)[:10])
 

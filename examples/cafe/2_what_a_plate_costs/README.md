@@ -8,27 +8,26 @@
 
 ---
 
-**Yes, all three make money over their ingredients, Theo: about $3,200 a week between them.** That still has to pay wages, rent and everything else, so it isn't your profit.
+Theo, yes: all three make money over their ingredients, **about $3,200 a week** between them, a bit less once the chili oil is counted. That isn't profit yet: it still has to pay staff, rent, card fees and everything else.
 
-| Item | You charge | It costs you | Left each | Food cost | Sold a week | Left a week |
-|---|---|---|---|---|---|---|
-| Avo toast* | $13.50 | $1.99 | $11.51 | 15% | 95 | $1,093 |
-| Egg sando | $9.00 | $2.04 | $6.96 | 23% | 140 | $974 |
-| Latte 12 oz (with cup and lid) | $4.75 | $0.97 | $3.78 | 20% | 300 | $1,133 |
+| | Price | Food cost | Left per sale | Sold a week | Left a week |
+|---|---|---|---|---|---|
+| Latte 12oz | $4.75 | $0.97 (20%) | $3.78 | 300 | $1,133 |
+| Avo toast | $13.50 | at least $1.99 (15%) | at most $11.51 | 95 | at most $1,093 |
+| Egg sando | $9.00 | $2.04 (23%) | $6.96 | 140 | $974 |
 
-\*Chili oil isn't counted because I don't have its price. It would have to cost over $2 per toast to push food cost past 30%.
+**Where the money goes**
+- **Latte:** coffee is the biggest piece at 50¢. One extra gram per cup costs you about $8 a week.
+- **Toast:** the avocado is $1.08, so every one you throw out costs that much.
+- **Sando:** the bun (65¢), then bacon (59¢). One extra slice on every sando is about $42 a week.
 
-You didn't give a target, so I used 30% food cost as a yardstick. All three are under it, and I see no food-cost reason to raise a price.
+**Prices:** I see no need to change any from these numbers. At 30% food cost (a common yardstick, not your target) you'd need $3.25 for the latte, $6.81 for the sando and at least $6.64 for the toast. The toast stays under 30% unless the chili oil is over $2.06 a serving.
 
-**Where to watch the money**
-- **Avo toast:** the avocado is $1.08 of the $1.99, so each one you throw out costs that much.
-- **Egg sando:** the bun (65¢) and bacon (59¢) are the big items. One extra slice of bacon on every sando is about $42 a week.
-- **Latte:** coffee is about half the cost. One extra gram per shot is about $8 a week, and one extra ounce of milk about $10.
+**What's behind the numbers:** Daybreak prices are from your Nov 30 invoice, the rest from your notes. I read the 10 oz of milk as fluid ounces. Spills, remakes and bad avocados aren't counted, so real costs run somewhat higher.
 
-These figures leave out spoilage, spills, remakes and dial-in shots, so your real costs will be somewhat higher.
+**Questions for you**
+1. Chili oil: what does it cost, what size is it, and how much goes on a toast?
+2. Is anything missing, like butter on the bread or bun, or oil in the pan?
+3. In a week you'd use about 17.5 lb of bacon and 375 eggs. The Nov 30 delivery had 15 lb and 360. Was there stock on the shelf, do you buy more elsewhere, or does that delivery cover a different stretch?
 
-**Two things to send me**
-1. What else goes into or out with these? For example chili oil (price and amount), butter or oil, salt or lemon, a wrapper or to-go box, a sleeve, syrup or oat milk.
-2. A newer Daybreak invoice, if you have one. I used the Nov 30 prices, and the rest came from your notes.
-
-I saved your prices and recipes in `kitchen_book.xlsx`. Attach it next time so you don't have to type them again.
+I saved it all in `kitchen_book.xlsx`. Bring that back with your next invoice and I can show what went up.

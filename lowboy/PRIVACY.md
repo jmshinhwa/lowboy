@@ -2,7 +2,7 @@
 
 December 24, 2026
 
-**Lowboy collects nothing.** It is a set of instructions and Python scripts. It has no server, no account, no tracking, no connector, and its scripts make no network requests.
+**Lowboy collects nothing.** It is a set of written instructions for Claude. It contains no program, and it has no server, no account, no tracking and no connector.
 
 - **What it reads:** the files you attach (invoices, notes, counts, sales, your kitchen book), only to do the job you asked for.
 - **Where that happens:** in your conversation with Claude. What Anthropic does with conversations and files is described in Anthropic's own privacy policy and depends on your plan and settings.

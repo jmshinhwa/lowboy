@@ -8,43 +8,45 @@
 
 ---
 
-**Call Northgate before you count on Friday: it's Christmas Day.** If they can't deliver until Saturday, change the date in the text. On tonight's shelf you have enough for about 9 ribeyes, 10 half chickens, no mussels, and 24 brûlées (cream and eggs permitting).
+**Northgate: 2 cases ribeye, 2 cases chicken, 1 case cream, 3 bags mussels, 1 bag potatoes. About $757**, plus the $8.50 fuel surcharge if they charge it again. Prices are from the Dec 17 invoice, and ribeye is billed by weight.
 
-**Northgate: 2 ribeye, 2 chicken, 1 cream, 3 mussels, 1 potato. About $757** at last prices, plus the fuel surcharge if they charge it again ($8.50 last time).
+**Tomorrow is Christmas Day, so check that Northgate will actually deliver.** If nothing comes Friday, tonight's shelf covers about 9 ribeye, 10 half chickens and no mussels.
 
-```
-Copper Lane Bistro - delivery Friday Dec 25
+**Text to send**
 
-2 x Ribeye lip-on (15.2 lb)
-2 x Chicken, whole 3.5 lb (12 ct)
-1 x Heavy cream (12 qt)
-3 x Mussels PEI (10 lb)
-1 x Russet potato (50 lb)
-```
+> Hi, Copper Lane Bistro. Order for delivery Fri Dec 25. If you don't deliver Christmas Day, what is the earliest you can?
+> - Ribeye lip-on CH: 2 cases
+> - Chicken whole 3.5#, 12 ct: 2 cases
+> - Heavy cream 36%, 12/1 qt: 1 case
+> - Mussels PEI, 10 lb: 3
+> - Potato russet, 50 lb: 1
 
-**No butter needed:** you have 19 lb and the weekend takes about 11.
+**Not needed**
+- **Butter:** you have 19 lb and the weekend uses about 10.6 lb.
 
-**Judgment calls**
-- **Mussels:** I used a 5% cushion instead of the usual 10%. At 10% you'd be buying a fourth case of something that doesn't keep. Three cases leaves 2 lb spare.
-- **Ribeye:** one piece only gets you to about 26 plates, so order two. About 12 lb should be left, so keep the second sealed until you need it.
-- **Chicken:** two cases leaves about 11 birds after Sunday. One case covers 34 of your 36 halves, so drop to one if you'd rather run out than carry birds.
-- **Also left over:** about 9 qt cream and 37 lb potatoes.
+**How I figured it**
+- Your plate numbers are taken as the total for Fri to Sun, with 10% extra.
+- Mussels get only 5% extra, because 10% would force a 4th bag. 3 bags cover 30 plates.
+- "Half a bag" of potatoes is read as 25 lb.
 
-**Check tonight, while you might still be able to buy.** These weren't in your count and have no supplier in the book:
+**Left over**
+- **Chicken:** about 11 whole birds on Sunday night if you sell 36 plates. One case would save $52.20 but gives only 34 plates. I'd take 2 and use the rest early next week.
+- **Ribeye:** about 12 lb on Sunday night. One case would get you only 26 plates.
+- **Mussels:** about 2 lb.
+- Cream (about 9 qt) and potatoes (about 40 lb) will be left too, but they keep longer.
 
-| Item | Weekend needs |
-|---|---|
-| **Eggs** | **52. You had 48 on Sunday, so you're likely short** |
-| Sugar | amount isn't in the brûlée recipe |
-| Bread | 7–8 loaves |
-| Romaine | 15 heads |
-| Lemons | 18 for chicken, plus juice for dressing |
-| Box wine | about 3.5 L (one 5 L box) |
-| Dressing oil and mustard | enough for about 1 qt of dressing |
+**Please check**
+1. **Eggs:** 26 brulees need 52, or 58 with extra. You had 48 on Sunday, so you're short unless more came in since.
+2. **Ribeye:** you had 7 lb on Sunday and 9 lb tonight, with no delivery in the book. Did one come in? If it's really 7 lb, the order is still 2 cases.
+3. **Not counted, and I don't have their supplier.** Do you have these, with 10% extra included?
+   - 17 heads romaine
+   - 20 lemons
+   - 8 loaves bread
+   - 3.6 l box wine
+4. **Dressing:** you need about 33 fl oz. If none is made, one batch (1.5 qt) takes 32 fl oz oil, 12 fl oz lemon juice and mustard.
+5. **Sugar and mustard:** the recipes have no amounts, so check those by eye.
 
-I assumed nothing else is already on its way. What's Northgate's cut-off time?
-
-Files are in the download:
-- `northgate_order.txt`: the text above
-- `Order_sheet.xlsx`: also lists wine, bread and lemons as "Supplier?", counted as zero on the shelf; it leaves out romaine and dressing oil
-- `kitchen_book.xlsx`: updated with tonight's count; attach this one next time
+Files are:
+- `Order_sheet.xlsx`
+- `kitchen_book.xlsx` (tonight's count added)
+- `order_answer.md`

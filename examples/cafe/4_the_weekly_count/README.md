@@ -8,29 +8,49 @@
 
 ---
 
-Your food cost feels high mostly because of **prices**. At this week's sales, price rises added about $49, while the unexplained gap in what you counted is about $29.
+**The biggest gap is milk: 3.3 gal, $15.26.** Everything missing for Dec 14–20 adds up to $28.67. Price rises are costing you more than that: $49.14 a week.
 
-**Prices, Nov 30 → Dec 14**
+**What's missing**
 
-| Item | Was | Now | Extra this week |
-|---|---|---|---|
-| Eggs, per dozen | $2.75 | $3.50 (+27%) | $23.50 |
-| Avocado, each | $1.08 | $1.30 (+20%) | $20.80 |
-| Milk, per gallon | $4.45 | $4.65 (+4%) | $4.84 |
+| Item | Missing | Money |
+|---|---|---|
+| Milk | 3.3 gal | $15.26 |
+| Bacon | 2.5 lb (40 slices) | $11.88 |
 
-That's 28¢ more per avo toast, 13¢ per egg sando and 2¢ per latte. Food cost on those three went from 19.3% to 20.6% by your recipes. Adding 50¢ to the toast and 25¢ to the sando would bring in about $83 a week if sales hold.
+Eggs, avocados and cheddar are fine.
 
-**What's missing: $28.67**
-- **Milk, 3.3 gal ($15.26).** Do drip coffees get milk? About 2 oz in each of the 188 would explain all of it, and your book has no drip recipe. If not, check what's left in the steaming pitcher; the gap works out to 1.35 oz per latte.
-- **Bacon, 2.5 lb ($11.88).** Count the slices in a pound. It's invoiced as 14/18 per pound and your book assumes 16. At 14, two slices on 140 sandos is exactly the 20 lb you used. If you get 16, look for extra slices going on.
-- **Eggs, avocados, cheddar:** fine.
+**Buns don't add up.** You should have had 16 left and counted 40. Check that 12 and 40 are right, look for a delivery slip that isn't in your book, and ask if 24 sandos went out on something else. If there was an extra delivery, other gaps could be bigger too.
 
-**Buns don't add up.** You sold 140 egg sandos but only 116 buns left the shelf. Eggs match those sales to within 2 eggs, so I'd check the bun numbers: 12 on the 13th (more in the freezer?), 40 on the 20th, or buns bought that aren't in the book.
+**Then check, quickest first**
 
-**Not checked:** beans, cups, lids, bread, mayo and hot sauce weren't counted. Please count beans next time: lattes alone should have used 12.3 lb, about $154, more than any other ingredient in your recipes. Chili oil and drip coffee aren't in the recipes.
+1. **Weigh 10 bacon slices.** I used 1 oz each, but your invoice says 14/18 slices a pound. If 10 weigh about 11.4 oz, no bacon is missing. If about 10 oz, look at portions and waste nobody wrote down.
+2. **Weigh 10 cheddar slices.** I used 1 oz; the invoice says .75–1 oz. At .75 oz, 2.4 lb ($9.26) would be missing.
+3. **Watch the milk.** Does drip coffee get a splash? About 2.2 fl oz in each of 188 cups would explain the whole gap. If not, check for leftover steamed milk: the gap is 1.4 fl oz per latte.
 
-Over a year at this pace, the price rises come to about $2,560 and the gap to about $1,490. Your sales report has no dates, so I took it to be Dec 14–20.
+**Prices, Nov 30 to Dec 14 invoices**
 
-Files are in the download:
-- `Weekly_count.xlsx`: the item-by-item count
-- `kitchen_book.xlsx`: now holds both counts, so send me this one next time
+| Item | Was → now | Extra a week |
+|---|---|---|
+| Eggs, per dozen | $2.75 → $3.50 (+27%) | $23.50 |
+| Avocados, each | $1.08 → $1.30 (+20%) | $20.80 |
+| Milk, per gallon | $4.45 → $4.65 (+4%) | $4.84 |
+
+The avocado case is still $52 but holds 40 instead of 48. Ask your rep for 48s (40s are usually bigger fruit).
+
+**Your plates now**
+
+| Plate | Food cost | Of menu price |
+|---|---|---|
+| Egg sando ($9) | $2.17 | 24% |
+| Latte ($4.75) | $0.99 | 21% |
+| Avo toast ($13.50) | at least $2.27 (no chili oil price) | at least 17% |
+
+None of these looks high by itself.
+
+**In a year**, if nothing changes: about $1,400 in missing milk and bacon, and about $2,600 from the price rises.
+
+**What I couldn't judge:** coffee, cups, bread, lids, sauces and chili oil weren't counted, and drip coffee has no recipe. The six items you did count came to $577.08 used on $4,592.50 of sales (12.6%), so that is not your full food cost. Please count beans next time: coffee is 50¢ of a latte's 99¢.
+
+Your register report has no dates, so I took it as Dec 14–20. Tell me if it isn't.
+
+Saved: `Weekly_count.xlsx`, and `kitchen_book.xlsx` with both counts and this week's plates sold.
