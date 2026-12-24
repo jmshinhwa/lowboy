@@ -7,8 +7,6 @@ A lowboy is the fridge under the counter. This is the math under the food: four 
 > *"Butter: same $118.80, but the case is 30 lb, not 36. That's $3.30 → $3.96 a lb (+20%)."*
 > From the first example. The invoice looked fine, and its sums were right.
 
-![A creased supplier invoice and what Lowboy found on it](images/01_invoice.jpg)
-
 ## What it does
 
 | You have | You get | Skill |
