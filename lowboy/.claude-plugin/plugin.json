@@ -1,0 +1,9 @@
+{
+  "name": "lowboy",
+  "displayName": "Lowboy: kitchen math after close",
+  "version": "1.0.0",
+  "description": "For small restaurants and cafes. Photo of a supplier invoice in, and you see what got dearer and what that costs per plate. Also plate cost, what is missing after the weekly count, and the next order.",
+  "author": { "name": "Rulestamp", "email": "support@getreadystack.com" },
+  "license": "MIT",
+  "keywords": ["restaurant", "cafe", "food cost", "recipe costing", "supplier invoice", "inventory", "kitchen"]
+}

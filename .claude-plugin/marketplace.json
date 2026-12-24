@@ -1,0 +1,15 @@
+{
+  "name": "lowboy",
+  "owner": {
+    "name": "Rulestamp",
+    "email": "support@getreadystack.com"
+  },
+  "plugins": [
+    {
+      "name": "lowboy",
+      "source": "./lowboy",
+      "description": "For small restaurants and cafes. Photo of a supplier invoice in, and you see what got dearer and what that costs per plate. Also plate cost, what is missing after the weekly count, and the next order."
+    }
+  ],
+  "description": "Lowboy, kitchen math after close for small restaurants and cafes"
+}

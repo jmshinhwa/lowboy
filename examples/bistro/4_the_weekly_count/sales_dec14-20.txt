@@ -1,0 +1,8 @@
+COPPER LANE BISTRO    ITEM SALES    12/14/2026 - 12/20/2026
+RIBEYE FRITES        48    1,728.00
+1/2 CHICKEN          62    1,488.00
+MUSSELS              41      861.00
+HOUSE SALAD          55      605.00
+CR BRULEE            44      440.00
+KIDS PASTA            9       81.00
+FOOD TOTAL                 5,203.00
