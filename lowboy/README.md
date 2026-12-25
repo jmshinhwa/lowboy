@@ -20,9 +20,7 @@ All four share one Excel file, **`kitchen_book.xlsx`**. It holds your prices, pl
 
 ## Try it
 
-In Claude Code: `/plugin install lowboy --marketplace jmshinhwa/lowboy`
-
-Add the plugin, attach your own file, and write the way you talk:
+Attach your own file and write the way you talk:
 
 1. *"Last two deliveries from my supplier. Something is off."* (attach two invoices from the same supplier)
 2. *"What does this dish actually cost me? I charge 36."* (attach your recipe note and an invoice)
@@ -45,7 +43,7 @@ The folder [`examples`](https://github.com/jmshinhwa/lowboy/tree/main/examples) 
 - Pack sizes like `36/1 LB`, `15 DZ`, `4/1 GAL` and meat billed by weight are understood. Ounces, pounds, quarts, grams, pieces and slices are converted. From pieces to weight it asks you once and writes it in the book.
 - US dollars by default. Say another currency and it uses that.
 - Photos: flat, with light from the side. It reads creased and crooked paper, but not what is not there.
-- **How it calculates:** Lowboy is a set of written instructions, no program. Claude writes a small calculation for your numbers and runs it, so "Code execution and file creation" has to be on in your Claude settings (it is by default, says Claude's help page).
+- **How it calculates:** Lowboy is a set of written instructions, no program. Claude writes a small calculation for your numbers and runs it, so "Code execution and file creation" has to be switched on in Claude (it is from the start, says Claude's help page).
 - **If a number looks wrong**, say *"show me how you got that"* and you see the sum behind it. If it is still wrong, write to support@getreadystack.com with the line from the invoice. Black out the names.
 
 ## Data
